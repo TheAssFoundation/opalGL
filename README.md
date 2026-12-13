@@ -4,9 +4,9 @@ OpalGL is a real-time refractive opal material first developed in FabGUI. It ben
 
 ## Live demo
 
-[![Milky Opal and Black Opal bending the same moving lines, rendered by the OpalGL shader](demo/preview.webp)](https://lucipurrsdad.github.io/opalGL/demo/)
+[![Milky Opal and Black Opal bending the same moving lines, rendered by the OpalGL shader](demo/preview.webp)](https://theassfoundation.github.io/opalGL/demo/)
 
-**[Open the interactive demo ↗](https://lucipurrsdad.github.io/opalGL/demo/)** · Compare Milky and Black side by side, switch the dark pane to GPT Special, or take refraction to zero to see the difference at the rim. Runs in a WebGL 2 browser.
+**[Open the interactive demo ↗](https://theassfoundation.github.io/opalGL/demo/)** · Compare Milky and Black side by side, switch the dark pane to GPT Special, or take refraction to zero to see the difference at the rim. Runs in a WebGL 2 browser.
 
 ## Qt 6 / QML integration
 
@@ -67,4 +67,4 @@ Measured with `EXT_disjoint_timer_query_webgl2` on an AMD Radeon RX 9070 XT (Mes
 
 OpalGL uses a single material pass and up to three backdrop reads, with no time-dependent shader state. In a static host scene, draw again only when the backdrop, bounds, or material settings change.
 
-Derived from the OpalGL implementation in [FabGUI](https://github.com/LucipurrsDad/FabGUI). AGPL-3.0-or-later; see [LICENSE](LICENSE). Versions published before December 8, 2026 were released under GPL-3.0.
+Derived from the OpalGL implementation in [FabGUI](https://github.com/TheAssFoundation/FabGUI). AGPL-3.0-or-later; see [LICENSE](LICENSE). Versions published before December 8, 2026 were released under GPL-3.0.
